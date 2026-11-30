@@ -73,6 +73,14 @@ export function fetchDataStatus(): Promise<DataStatusResponse> {
   return apiFetch<DataStatusResponse>("/api/data/status");
 }
 
+export function fetchHealth(): Promise<{
+  status: string;
+  gemini_configured: boolean;
+  database_backend: string;
+}> {
+  return apiFetch("/api/health");
+}
+
 export async function uploadVerifiedDataset(file: File): Promise<{
   status: string;
   imported_stops: number;

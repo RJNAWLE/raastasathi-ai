@@ -90,8 +90,13 @@ export const ConfirmationScreen: React.FC<ConfirmationScreenProps> = ({
           <div className="space-y-2 flex-1">
             <p className="text-base font-semibold">{aiResponse.assistant_reply}</p>
             <p className="text-xs opacity-75">
-              AI Mode: {aiResponse.ai_mode === "gemini" ? "Google Gemini" : "Multilingual NLU"}
+              AI Mode: {aiResponse.ai_mode === "gemini" ? "Google Gemini" : "Multilingual NLU (Fallback)"}
             </p>
+            {aiResponse.warnings.length > 0 && (
+              <p className="text-xs font-medium text-amber-800 bg-amber-100/70 rounded-lg px-2.5 py-1 inline-block">
+                {aiResponse.warnings[0]}
+              </p>
+            )}
 
             {aiResponse.ambiguous_origin_candidates.length > 0 && (
               <div className="flex flex-wrap gap-2 pt-1">

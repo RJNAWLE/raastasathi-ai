@@ -6,15 +6,13 @@ services:
       POSTGRES_USER: ${POSTGRES_USER:-raastasathi}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-raastasathi_dev_pass}
       POSTGRES_DB: ${POSTGRES_DB:-raastasathi}
-    ports:
-      - "5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-raastasathi}"]
-      interval: 10s
+      interval: 5s
       timeout: 5s
-      retries: 5
+      retries: 10
 
   backend:
     build:
@@ -33,6 +31,12 @@ services:
     depends_on:
       postgres:
         condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:8000/api/health || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
     volumes:
       - ./backend/data/verified:/app/data/verified
 
@@ -47,7 +51,8 @@ services:
     ports:
       - "3000:80"
     depends_on:
-      - backend
+      backend:
+        condition: service_healthy
 
 volumes:
   postgres_data:

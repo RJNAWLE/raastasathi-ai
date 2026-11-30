@@ -7,7 +7,7 @@ import {
 } from "../types/api";
 import { TRANSLATIONS } from "../i18n/translations";
 import { AvailableTTSVoice, listSpeechVoices, speakText } from "../services/ttsService";
-import { fetchDataStatus, uploadVerifiedDataset } from "../services/api";
+import { fetchDataStatus, fetchHealth, uploadVerifiedDataset } from "../services/api";
 
 interface SettingsScreenProps {
   settings: UserSettings;
@@ -23,6 +23,7 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({
   const t = TRANSLATIONS[settings.language];
   const [voices, setVoices] = useState<AvailableTTSVoice[]>([]);
   const [dataStatus, setDataStatus] = useState<DataStatusResponse | null>(null);
+  const [geminiConfigured, setGeminiConfigured] = useState<boolean | null>(null);
   const [uploadMsg, setUploadMsg] = useState<string | null>(null);
 
   useEffect(() => {
@@ -33,6 +34,9 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({
     }
     fetchDataStatus()
       .then(setDataStatus)
+      .catch(() => {});
+    fetchHealth()
+      .then((h) => setGeminiConfigured(h.gemini_configured))
       .catch(() => {});
   }, []);
 
@@ -229,6 +233,21 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({
                 {dataStatus.sample_stops_count} / {dataStatus.sample_routes_count}
               </div>
             </div>
+          </div>
+        )}
+
+        {geminiConfigured !== null && (
+          <div
+            className={`rounded-xl border px-3.5 py-2.5 text-xs sm:text-sm ${
+              geminiConfigured
+                ? "border-emerald-200 bg-emerald-50 text-emerald-900"
+                : "border-amber-200 bg-amber-50 text-amber-950"
+            }`}
+          >
+            <span className="font-bold">Gemini API Key: </span>
+            {geminiConfigured
+              ? "Configured on backend"
+              : "Key not set — running with built-in deterministic multilingual NLU fallback"}
           </div>
         )}
 
