@@ -1,0 +1,53 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: raastasathi-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-raastasathi}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-raastasathi_dev_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-raastasathi}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-raastasathi}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: raastasathi-backend
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.1-flash-lite-preview}
+      DATABASE_URL: ${DATABASE_URL:-postgresql+psycopg://raastasathi:raastasathi_dev_pass@postgres:5432/raastasathi}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000,http://localhost:5173}
+      ALLOW_SAMPLE_DEMO_DATA: ${ALLOW_SAMPLE_DEMO_DATA:-true}
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./backend/data/verified:/app/data/verified
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ""
+        VITE_APP_DEFAULT_LANGUAGE: ${VITE_APP_DEFAULT_LANGUAGE:-mr-IN}
+    container_name: raastasathi-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

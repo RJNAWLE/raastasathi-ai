@@ -1,0 +1,598 @@
+{
+  "metadata": {
+    "dataset_id": "pune-pmpml-sample-demo-v1",
+    "city": "Pune, Maharashtra",
+    "operator": "PMPML (Sample Demonstration Corridor Model)",
+    "is_verified": false,
+    "data_source": "SAMPLE_DEMO",
+    "version": "1.0.0",
+    "disclaimer_en": "SAMPLE DEMONSTRATION DATA ONLY: Bus corridor codes, estimated durations, and sequences are illustrative for hackathon demonstration. Official PMPML bus numbers, live schedules, fares, and real-time arrivals are NOT fabricated and are marked unavailable unless a verified GTFS/CSV/GeoJSON dataset is imported.",
+    "disclaimer_mr": "ही केवळ नमुना (Sample Demo) माहिती आहे. अधिकृत PMPML बस क्रमांक, तिकीट दर आणि थेट वेळापत्रक उपलब्ध नसल्यास ते स्पष्टपणे अनुपलब्ध दर्शवले जातात."
+  },
+  "stops": [
+    {
+      "stop_id": "STOP_PUNE_STATION",
+      "name_en": "Pune Station",
+      "name_mr": "पुणे स्टेशन",
+      "name_hi": "पुणे स्टेशन",
+      "area_en": "Station Road",
+      "area_mr": "स्टेशन रोड",
+      "lat": 18.5289,
+      "lon": 73.8744,
+      "aliases": [
+        "पुणे स्टेशन", "पुणे रेल्वे स्टेशन", "स्टेशन", "पुणे स्टेशनावरुन",
+        "pune station", "pune railway station", "pune stn", "station"
+      ]
+    },
+    {
+      "stop_id": "STOP_SWARGATE",
+      "name_en": "Swargate",
+      "name_mr": "स्वारगेट",
+      "name_hi": "स्वारगेट",
+      "area_en": "Swargate Junction",
+      "area_mr": "स्वारगेट चौक",
+      "lat": 18.5018,
+      "lon": 73.8636,
+      "aliases": [
+        "स्वारगेट", "स्वार गेट", "स्वारगेट बस स्टँड", "स्वारगेटला",
+        "swargate", "swar gate", "swargate bus stand", "swargate depot"
+      ]
+    },
+    {
+      "stop_id": "STOP_SHIVAJINAGAR",
+      "name_en": "Shivajinagar",
+      "name_mr": "शिवाजीनगर",
+      "name_hi": "शिवाजीनगर",
+      "area_en": "Shivajinagar Bus Stand",
+      "area_mr": "शिवाजीनगर बस स्थानक",
+      "lat": 18.5314,
+      "lon": 73.8446,
+      "aliases": [
+        "शिवाजीनगर", "शिवाजी नगर", "शिवाजीनगर बस स्थानक",
+        "shivajinagar", "shivaji nagar", "s nagar"
+      ]
+    },
+    {
+      "stop_id": "STOP_DECCAN",
+      "name_en": "Deccan Gymkhana",
+      "name_mr": "डेक्कन जिमखाना",
+      "name_hi": "डेक्कन जिमखाना",
+      "area_en": "JM Road / Deccan",
+      "area_mr": "जे.एम. रोड / डेक्कन",
+      "lat": 18.5158,
+      "lon": 73.8414,
+      "aliases": [
+        "डेक्कन", "डेक्कन जिमखाना", "डेक्कन बस स्टॉप",
+        "deccan", "deccan gymkhana", "jm road"
+      ]
+    },
+    {
+      "stop_id": "STOP_FC_ROAD",
+      "name_en": "Fergusson College (FC Road)",
+      "name_mr": "फर्ग्युसन कॉलेज (एफ.सी. रोड)",
+      "name_hi": "फर्ग्युसन कॉलेज",
+      "area_en": "FC Road",
+      "area_mr": "एफ.सी. रोड",
+      "lat": 18.5236,
+      "lon": 73.8415,
+      "aliases": [
+        "एफसी रोड", "एफ.सी. रोड", "फर्ग्युसन कॉलेज", "गुडलक चौक",
+        "fc road", "fergusson college", "goodluck chowk"
+      ]
+    },
+    {
+      "stop_id": "STOP_ALKA_TALKIES",
+      "name_en": "Alka Talkies Chowk",
+      "name_mr": "अलका टॉकीज चौक",
+      "name_hi": "अलका टॉकीज चौक",
+      "area_en": "Tilak Road / Sadashiv Peth",
+      "area_mr": "टिळक रोड / सदाशिव पेठ",
+      "lat": 18.5137,
+      "lon": 73.8468,
+      "aliases": [
+        "अलका टॉकीज", "अलका चौक", "टिळक रोड",
+        "alka talkies", "alka chowk", "tilak road"
+      ]
+    },
+    {
+      "stop_id": "STOP_SARASBAUG",
+      "name_en": "Sarasbaug",
+      "name_mr": "सारसबाग",
+      "name_hi": "सारसबाग",
+      "area_en": "Sarasbaug / Nehru Stadium",
+      "area_mr": "सारसबाग / नेहरू स्टेडियम",
+      "lat": 18.5015,
+      "lon": 73.8529,
+      "aliases": [
+        "सारसबाग", "सारस बाग",
+        "sarasbaug", "saras baug"
+      ]
+    },
+    {
+      "stop_id": "STOP_MG_ROAD",
+      "name_en": "MG Road (Camp)",
+      "name_mr": "एम.जी. रोड (कॅम्प)",
+      "name_hi": "एम.जी. रोड (कैंप)",
+      "area_en": "Pune Camp",
+      "area_mr": "पुणे कॅम्प",
+      "lat": 18.5142,
+      "lon": 73.8789,
+      "aliases": [
+        "कॅम्प", "एमजी रोड", "एम.जी. रोड", "महात्मा गांधी रोड",
+        "camp", "mg road", "pune camp", "aurora towers"
+      ]
+    },
+    {
+      "stop_id": "STOP_PULGATE",
+      "name_en": "Pulgate Bus Stand",
+      "name_mr": "पुलगेट बस स्थानक",
+      "name_hi": "पुलगेट बस स्टैंड",
+      "area_en": "East Street / Camp",
+      "area_mr": "पुलगेट / कॅम्प",
+      "lat": 18.5076,
+      "lon": 73.8825,
+      "aliases": [
+        "पुलगेट", "पुलगेट स्टँड",
+        "pulgate", "poolgate", "pulgate bus stand"
+      ]
+    },
+    {
+      "stop_id": "STOP_KOTHRUD",
+      "name_en": "Kothrud Depot",
+      "name_mr": "कोथरूड डेपो",
+      "name_hi": "कोथरूड डिपो",
+      "area_en": "Paud Road, Kothrud",
+      "area_mr": "पौड रोड, कोथरूड",
+      "lat": 18.5074,
+      "lon": 73.8077,
+      "aliases": [
+        "कोथरूड", "कोथरूड डेपो", "पौड रोड",
+        "kothrud", "kothrud depot", "paud road"
+      ]
+    },
+    {
+      "stop_id": "STOP_VANAZ",
+      "name_en": "Vanaz Corner",
+      "name_mr": "वनाझ कॉर्नर",
+      "name_hi": "वनाज़ कॉर्नर",
+      "area_en": "Vanaz, Kothrud",
+      "area_mr": "वनाझ, कोथरूड",
+      "lat": 18.5090,
+      "lon": 73.7916,
+      "aliases": [
+        "वनाझ", "वनाझ कॉर्नर",
+        "vanaz", "vanaz corner"
+      ]
+    },
+    {
+      "stop_id": "STOP_WARJE",
+      "name_en": "Warje Malwadi",
+      "name_mr": "वारजे माळवाडी",
+      "name_hi": "वारजे मालवाड़ी",
+      "area_en": "Warje",
+      "area_mr": "वारजे",
+      "lat": 18.4865,
+      "lon": 73.8022,
+      "aliases": [
+        "वारजे", "वारजे माळवाडी",
+        "warje", "warje malwadi"
+      ]
+    },
+    {
+      "stop_id": "STOP_KATRAJ",
+      "name_en": "Katraj Bus Stand",
+      "name_mr": "कात्रज बस स्थानक",
+      "name_hi": "कात्रज बस स्टैंड",
+      "area_en": "Katraj",
+      "area_mr": "कात्रज",
+      "lat": 18.4529,
+      "lon": 73.8652,
+      "aliases": [
+        "कात्रज", "कात्रज चौक", "कात्रज डेपो",
+        "katraj", "katraj chowk", "katraj bus stand"
+      ]
+    },
+    {
+      "stop_id": "STOP_MARKET_YARD",
+      "name_en": "Market Yard",
+      "name_mr": "मार्केट यार्ड",
+      "name_hi": "मार्केट यार्ड",
+      "area_en": "Gultekdi / Market Yard",
+      "area_mr": "गुलटेकडी / मार्केट यार्ड",
+      "lat": 18.4883,
+      "lon": 73.8712,
+      "aliases": [
+        "मार्केट यार्ड", "गुलटेकडी",
+        "market yard", "gultekdi"
+      ]
+    },
+    {
+      "stop_id": "STOP_HADAPSAR",
+      "name_en": "Hadapsar Gadital",
+      "name_mr": "हडपसर गाडीतळ",
+      "name_hi": "हडपसर गाडीतल",
+      "area_en": "Hadapsar",
+      "area_mr": "हडपसर",
+      "lat": 18.5011,
+      "lon": 73.9278,
+      "aliases": [
+        "हडपसर", "हडपसर गाडीतळ",
+        "hadapsar", "hadapsar gadital"
+      ]
+    },
+    {
+      "stop_id": "STOP_MANAPA",
+      "name_en": "PMC Bhavan (Manapa)",
+      "name_mr": "मनपा भवन (पीएमसी)",
+      "name_hi": "मनपा भवन",
+      "area_en": "Shivaji Road / PMC",
+      "area_mr": "मनपा / शिवाजी रोड",
+      "lat": 18.5230,
+      "lon": 73.8535,
+      "aliases": [
+        "मनपा", "मनपा भवन", "पुणे मनपा", "कॉर्पोरेशन",
+        "manapa", "pmc", "pmc bhavan", "corporation"
+      ]
+    },
+    {
+      "stop_id": "STOP_YERWADA",
+      "name_en": "Yerwada",
+      "name_mr": "येरवडा",
+      "name_hi": "येरवडा",
+      "area_en": "Nagar Road, Yerwada",
+      "area_mr": "नगर रोड, येरवडा",
+      "lat": 18.5529,
+      "lon": 73.8797,
+      "aliases": [
+        "येरवडा", "गुंजन चौक",
+        "yerwada", "yerawada", "gunjan chowk"
+      ]
+    },
+    {
+      "stop_id": "STOP_KALYANI_NAGAR",
+      "name_en": "Kalyani Nagar",
+      "name_mr": "कल्याणी नगर",
+      "name_hi": "कल्याणी नगर",
+      "area_en": "Kalyani Nagar",
+      "area_mr": "कल्याणी नगर",
+      "lat": 18.5463,
+      "lon": 73.9033,
+      "aliases": [
+        "कल्याणी नगर", "कल्याणीनगर",
+        "kalyani nagar", "kalyaninagar"
+      ]
+    },
+    {
+      "stop_id": "STOP_VIMAN_NAGAR",
+      "name_en": "Viman Nagar",
+      "name_mr": "विमान नगर",
+      "name_hi": "विमान नगर",
+      "area_en": "Viman Nagar / Phoenix",
+      "area_mr": "विमान नगर",
+      "lat": 18.5679,
+      "lon": 73.9143,
+      "aliases": [
+        "विमान नगर", "विमाननगर",
+        "viman nagar", "vimannagar", "phoenix mall pune"
+      ]
+    },
+    {
+      "stop_id": "STOP_UNIVERSITY",
+      "name_en": "Pune University Gate",
+      "name_mr": "पुणे विद्यापीठ गेट",
+      "name_hi": "पुणे विश्वविद्यालय गेट",
+      "area_en": "Ganeshkhind Road",
+      "area_mr": "गणेशखिंड रोड",
+      "lat": 18.5529,
+      "lon": 73.8256,
+      "aliases": [
+        "विद्यापीठ", "पुणे विद्यापीठ", "युनिव्हर्सिटी", "सावित्रीबाई फुले विद्यापीठ",
+        "pune university", "university", "sppu", "vidyapeeth"
+      ]
+    },
+    {
+      "stop_id": "STOP_AUNDH",
+      "name_en": "Aundh Parihar Chowk",
+      "name_mr": "औंध परिहार चौक",
+      "name_hi": "औंध परिहार चौक",
+      "area_en": "Aundh",
+      "area_mr": "औंध",
+      "lat": 18.5580,
+      "lon": 73.8075,
+      "aliases": [
+        "औंध", "परिहार चौक",
+        "aundh", "parihar chowk"
+      ]
+    },
+    {
+      "stop_id": "STOP_BANER",
+      "name_en": "Baner Phata",
+      "name_mr": "बाणेर फाटा",
+      "name_hi": "बाणेर फाटा",
+      "area_en": "Baner",
+      "area_mr": "बाणेर",
+      "lat": 18.5590,
+      "lon": 73.7868,
+      "aliases": [
+        "बाणेर", "बाणेर फाटा",
+        "baner", "baner phata", "baner road"
+      ]
+    },
+    {
+      "stop_id": "STOP_HINJEWADI",
+      "name_en": "Hinjewadi Phase 1",
+      "name_mr": "हिंजवडी फेज १",
+      "name_hi": "हिंजवडी फेज १",
+      "area_en": "Hinjewadi IT Park",
+      "area_mr": "हिंजवडी आयटी पार्क",
+      "lat": 18.5913,
+      "lon": 73.7389,
+      "aliases": [
+        "हिंजवडी", "हिंजवडी फेज १", "वाकड",
+        "hinjewadi", "hinjawadi", "hinjewadi phase 1", "wakad"
+      ]
+    },
+    {
+      "stop_id": "STOP_PIMPRI",
+      "name_en": "Pimpri",
+      "name_mr": "पिंपरी",
+      "name_hi": "पिंपरी",
+      "area_en": "Pimpri-Chinchwad",
+      "area_mr": "पिंपरी-चिंचवड",
+      "lat": 18.6298,
+      "lon": 73.7997,
+      "aliases": [
+        "पिंपरी", "पिंपरी चिंचवड",
+        "pimpri", "pcmc", "pimpri chinchwad"
+      ]
+    },
+    {
+      "stop_id": "STOP_NIGDI",
+      "name_en": "Nigdi Bhakti Shakti",
+      "name_mr": "निगडी भक्ती शक्ती",
+      "name_hi": "निगडी भक्ति शक्ति",
+      "area_en": "Nigdi",
+      "area_mr": "निगडी",
+      "lat": 18.6512,
+      "lon": 73.7686,
+      "aliases": [
+        "निगडी", "भक्ती शक्ती",
+        "nigdi", "bhakti shakti"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "route_id": "DEMO-C1",
+      "display_code": "DEMO-C1",
+      "name_en": "Pune Station – MG Road – Swargate (Sample Corridor)",
+      "name_mr": "पुणे स्टेशन – कॅम्प – स्वारगेट (नमुना मार्ग)",
+      "name_hi": "पुणे स्टेशन – कैंप – स्वारगेट (नमूना मार्ग)",
+      "is_verified": false,
+      "data_source": "SAMPLE_DEMO",
+      "verified_fare_inr": null,
+      "fare_note_en": "Official fare unavailable in sample demo dataset",
+      "fare_note_mr": "नमुना डेटासेटमध्ये अधिकृत तिकीट दर उपलब्ध नाही",
+      "schedule_note_en": "Live schedule unavailable in sample demo dataset",
+      "schedule_note_mr": "नमुना डेटासेटमध्ये थेट वेळापत्रक उपलब्ध नाही",
+      "avg_segment_minutes": 7,
+      "bidirectional": true,
+      "stops": [
+        "STOP_PUNE_STATION",
+        "STOP_MG_ROAD",
+        "STOP_PULGATE",
+        "STOP_SWARGATE"
+      ]
+    },
+    {
+      "route_id": "DEMO-C2",
+      "display_code": "DEMO-C2",
+      "name_en": "Pune Station – PMC – Alka Talkies – Swargate (Sample Corridor)",
+      "name_mr": "पुणे स्टेशन – मनपा – अलका टॉकीज – स्वारगेट (नमुना मार्ग)",
+      "name_hi": "पुणे स्टेशन – मनपा – अलका टॉकीज – स्वारगेट (नमूना मार्ग)",
+      "is_verified": false,
+      "data_source": "SAMPLE_DEMO",
+      "verified_fare_inr": null,
+      "fare_note_en": "Official fare unavailable in sample demo dataset",
+      "fare_note_mr": "नमुना डेटासेटमध्ये अधिकृत तिकीट दर उपलब्ध नाही",
+      "schedule_note_en": "Live schedule unavailable in sample demo dataset",
+      "schedule_note_mr": "नमुना डेटासेटमध्ये थेट वेळापत्रक उपलब्ध नाही",
+      "avg_segment_minutes": 6,
+      "bidirectional": true,
+      "stops": [
+        "STOP_PUNE_STATION",
+        "STOP_MANAPA",
+        "STOP_ALKA_TALKIES",
+        "STOP_SARASBAUG",
+        "STOP_SWARGATE"
+      ]
+    },
+    {
+      "route_id": "DEMO-C3",
+      "display_code": "DEMO-C3",
+      "name_en": "Pune Station – Shivajinagar – Deccan – Kothrud – Vanaz (Sample Corridor)",
+      "name_mr": "पुणे स्टेशन – शिवाजीनगर – डेक्कन – कोथरूड – वनाझ (नमुना मार्ग)",
+      "name_hi": "पुणे स्टेशन – शिवाजीनगर – डेक्कन – कोथरूड – वनाज़ (नमूना मार्ग)",
+      "is_verified": false,
+      "data_source": "SAMPLE_DEMO",
+      "verified_fare_inr": null,
+      "fare_note_en": "Official fare unavailable in sample demo dataset",
+      "fare_note_mr": "नमुना डेटासेटमध्ये अधिकृत तिकीट दर उपलब्ध नाही",
+      "schedule_note_en": "Live schedule unavailable in sample demo dataset",
+      "schedule_note_mr": "नमुना डेटासेटमध्ये थेट वेळापत्रक उपलब्ध नाही",
+      "avg_segment_minutes": 7,
+      "bidirectional": true,
+      "stops": [
+        "STOP_PUNE_STATION",
+        "STOP_MANAPA",
+        "STOP_SHIVAJINAGAR",
+        "STOP_FC_ROAD",
+        "STOP_DECCAN",
+        "STOP_KOTHRUD",
+        "STOP_VANAZ"
+      ]
+    },
+    {
+      "route_id": "DEMO-C4",
+      "display_code": "DEMO-C4",
+      "name_en": "Shivajinagar – Deccan – Alka Talkies – Swargate – Katraj (Sample Corridor)",
+      "name_mr": "शिवाजीनगर – डेक्कन – अलका टॉकीज – स्वारगेट – कात्रज (नमुना मार्ग)",
+      "name_hi": "शिवाजीनगर – डेक्कन – अलका टॉकीज – स्वारगेट – कात्रज (नमूना मार्ग)",
+      "is_verified": false,
+      "data_source": "SAMPLE_DEMO",
+      "verified_fare_inr": null,
+      "fare_note_en": "Official fare unavailable in sample demo dataset",
+      "fare_note_mr": "नमुना डेटासेटमध्ये अधिकृत तिकीट दर उपलब्ध नाही",
+      "schedule_note_en": "Live schedule unavailable in sample demo dataset",
+      "schedule_note_mr": "नमुना डेटासेटमध्ये थेट वेळापत्रक उपलब्ध नाही",
+      "avg_segment_minutes": 7,
+      "bidirectional": true,
+      "stops": [
+        "STOP_SHIVAJINAGAR",
+        "STOP_DECCAN",
+        "STOP_ALKA_TALKIES",
+        "STOP_SARASBAUG",
+        "STOP_SWARGATE",
+        "STOP_MARKET_YARD",
+        "STOP_KATRAJ"
+      ]
+    },
+    {
+      "route_id": "DEMO-C5",
+      "display_code": "DEMO-C5",
+      "name_en": "Swargate – Pulgate – Hadapsar Gadital (Sample Corridor)",
+      "name_mr": "स्वारगेट – पुलगेट – हडपसर गाडीतळ (नमुना मार्ग)",
+      "name_hi": "स्वारगेट – पुलगेट – हडपसर गाडीतल (नमूना मार्ग)",
+      "is_verified": false,
+      "data_source": "SAMPLE_DEMO",
+      "verified_fare_inr": null,
+      "fare_note_en": "Official fare unavailable in sample demo dataset",
+      "fare_note_mr": "नमुना डेटासेटमध्ये अधिकृत तिकीट दर उपलब्ध नाही",
+      "schedule_note_en": "Live schedule unavailable in sample demo dataset",
+      "schedule_note_mr": "नमुना डेटासेटमध्ये थेट वेळापत्रक उपलब्ध नाही",
+      "avg_segment_minutes": 9,
+      "bidirectional": true,
+      "stops": [
+        "STOP_SWARGATE",
+        "STOP_PULGATE",
+        "STOP_HADAPSAR"
+      ]
+    },
+    {
+      "route_id": "DEMO-C6",
+      "display_code": "DEMO-C6",
+      "name_en": "Pune Station – Yerwada – Kalyani Nagar – Viman Nagar (Sample Corridor)",
+      "name_mr": "पुणे स्टेशन – येरवडा – कल्याणी नगर – विमान नगर (नमुना मार्ग)",
+      "name_hi": "पुणे स्टेशन – येरवडा – कल्याणी नगर – विमान नगर (नमूना मार्ग)",
+      "is_verified": false,
+      "data_source": "SAMPLE_DEMO",
+      "verified_fare_inr": null,
+      "fare_note_en": "Official fare unavailable in sample demo dataset",
+      "fare_note_mr": "नमुना डेटासेटमध्ये अधिकृत तिकीट दर उपलब्ध नाही",
+      "schedule_note_en": "Live schedule unavailable in sample demo dataset",
+      "schedule_note_mr": "नमुना डेटासेटमध्ये थेट वेळापत्रक उपलब्ध नाही",
+      "avg_segment_minutes": 8,
+      "bidirectional": true,
+      "stops": [
+        "STOP_PUNE_STATION",
+        "STOP_YERWADA",
+        "STOP_KALYANI_NAGAR",
+        "STOP_VIMAN_NAGAR"
+      ]
+    },
+    {
+      "route_id": "DEMO-C7",
+      "display_code": "DEMO-C7",
+      "name_en": "Swargate – Shivajinagar – Pune University – Aundh – Baner – Hinjewadi (Sample Corridor)",
+      "name_mr": "स्वारगेट – शिवाजीनगर – पुणे विद्यापीठ – औंध – बाणेर – हिंजवडी (नमुना मार्ग)",
+      "name_hi": "स्वारगेट – शिवाजीनगर – पुणे विश्वविद्यालय – औंध – बाणेर – हिंजवडी (नमूना मार्ग)",
+      "is_verified": false,
+      "data_source": "SAMPLE_DEMO",
+      "verified_fare_inr": null,
+      "fare_note_en": "Official fare unavailable in sample demo dataset",
+      "fare_note_mr": "नमुना डेटासेटमध्ये अधिकृत तिकीट दर उपलब्ध नाही",
+      "schedule_note_en": "Live schedule unavailable in sample demo dataset",
+      "schedule_note_mr": "नमुना डेटासेटमध्ये थेट वेळापत्रक उपलब्ध नाही",
+      "avg_segment_minutes": 9,
+      "bidirectional": true,
+      "stops": [
+        "STOP_SWARGATE",
+        "STOP_MANAPA",
+        "STOP_SHIVAJINAGAR",
+        "STOP_UNIVERSITY",
+        "STOP_AUNDH",
+        "STOP_BANER",
+        "STOP_HINJEWADI"
+      ]
+    },
+    {
+      "route_id": "DEMO-C8",
+      "display_code": "DEMO-C8",
+      "name_en": "Swargate – PMC – Shivajinagar – Pimpri – Nigdi (Sample Corridor)",
+      "name_mr": "स्वारगेट – मनपा – शिवाजीनगर – पिंपरी – निगडी (नमुना मार्ग)",
+      "name_hi": "स्वारगेट – मनपा – शिवाजीनगर – पिंपरी – निगडी (नमूना मार्ग)",
+      "is_verified": false,
+      "data_source": "SAMPLE_DEMO",
+      "verified_fare_inr": null,
+      "fare_note_en": "Official fare unavailable in sample demo dataset",
+      "fare_note_mr": "नमुना डेटासेटमध्ये अधिकृत तिकीट दर उपलब्ध नाही",
+      "schedule_note_en": "Live schedule unavailable in sample demo dataset",
+      "schedule_note_mr": "नमुना डेटासेटमध्ये थेट वेळापत्रक उपलब्ध नाही",
+      "avg_segment_minutes": 10,
+      "bidirectional": true,
+      "stops": [
+        "STOP_SWARGATE",
+        "STOP_MANAPA",
+        "STOP_SHIVAJINAGAR",
+        "STOP_PIMPRI",
+        "STOP_NIGDI"
+      ]
+    },
+    {
+      "route_id": "DEMO-C9",
+      "display_code": "DEMO-C9",
+      "name_en": "Swargate – Kothrud Depot – Warje Malwadi (Sample Corridor)",
+      "name_mr": "स्वारगेट – कोथरूड डेपो – वारजे माळवाडी (नमुना मार्ग)",
+      "name_hi": "स्वारगेट – कोथरूड डिपो – वारजे मालवाड़ी (नमूना मार्ग)",
+      "is_verified": false,
+      "data_source": "SAMPLE_DEMO",
+      "verified_fare_inr": null,
+      "fare_note_en": "Official fare unavailable in sample demo dataset",
+      "fare_note_mr": "नमुना डेटासेटमध्ये अधिकृत तिकीट दर उपलब्ध नाही",
+      "schedule_note_en": "Live schedule unavailable in sample demo dataset",
+      "schedule_note_mr": "नमुना डेटासेटमध्ये थेट वेळापत्रक उपलब्ध नाही",
+      "avg_segment_minutes": 8,
+      "bidirectional": true,
+      "stops": [
+        "STOP_SWARGATE",
+        "STOP_SARASBAUG",
+        "STOP_DECCAN",
+        "STOP_KOTHRUD",
+        "STOP_WARJE"
+      ]
+    },
+    {
+      "route_id": "DEMO-C10",
+      "display_code": "DEMO-C10",
+      "name_en": "Hadapsar – Pune Station – Shivajinagar (Sample Corridor)",
+      "name_mr": "हडपसर – पुणे स्टेशन – शिवाजीनगर (नमुना मार्ग)",
+      "name_hi": "हडपसर – पुणे स्टेशन – शिवाजीनगर (नमूना मार्ग)",
+      "is_verified": false,
+      "data_source": "SAMPLE_DEMO",
+      "verified_fare_inr": null,
+      "fare_note_en": "Official fare unavailable in sample demo dataset",
+      "fare_note_mr": "नमुना डेटासेटमध्ये अधिकृत तिकीट दर उपलब्ध नाही",
+      "schedule_note_en": "Live schedule unavailable in sample demo dataset",
+      "schedule_note_mr": "नमुना डेटासेटमध्ये थेट वेळापत्रक उपलब्ध नाही",
+      "avg_segment_minutes": 9,
+      "bidirectional": true,
+      "stops": [
+        "STOP_HADAPSAR",
+        "STOP_MG_ROAD",
+        "STOP_PUNE_STATION",
+        "STOP_MANAPA",
+        "STOP_SHIVAJINAGAR"
+      ]
+    }
+  ]
+}
